@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Colores personalizados INDECOPI */
+
   --color-indecopi-primary: #054A9E;
   --color-indecopi-primary-dark: #043a7a;
   --color-indecopi-primary-light: #E6F0FA;
@@ -11,7 +11,6 @@
 }
 
 :root {
-  /* Theme colors */
   --background: 0 0% 100%;
   --foreground: 222.2 84% 4.9%;
   --card: 0 0% 100%;
